@@ -14,6 +14,9 @@ public class UserDto implements Serializable {
   private String matUsu;
   private String celUsu;
   private String fecNacUsu;
+  private String usuUsu;
+  private String passUsu;
+
 
   public String getIdUsu() {
     return idUsu;
@@ -58,4 +61,12 @@ public class UserDto implements Serializable {
   public String getFecNacUsu() {return fecNacUsu;}
 
   public void setFecNacUsu(String fecNacUsu) {this.fecNacUsu = fecNacUsu;}
+
+  public String getUsuUsu() {return usuUsu;}
+
+  public void setUsuUsu(String usuUsu) {this.usuUsu = usuUsu;}
+
+  public String getPassUsu() {return passUsu;}
+
+  public void setPassUsu(String passUsu) {this.passUsu = passUsu;}
 }

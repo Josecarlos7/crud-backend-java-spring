@@ -13,4 +13,6 @@ public class UserRequest implements Serializable {
   private String matUsu;
   private String celUsu;
   private String fecNacUsu;
+  private String usuUsu;
+  private String passUsu;
 }

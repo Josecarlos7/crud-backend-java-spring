@@ -29,6 +29,13 @@ public class UserEntity implements Serializable {
 	@Basic
 	@Column(name = "FEC_NAC_USU")
 	private Date fecNacUsu;
+	@Basic
+	@Column(name = "USU_USU", length = 50)
+	private String usuUsu;
+	@Basic
+	@Column(name = "PASS_USU", length = 250)
+	private String passUsu;
+
 
 	public String getNomUsu() {
 		return nomUsu;
@@ -76,5 +83,21 @@ public class UserEntity implements Serializable {
 
 	public void setFecNacUsu(Date fecNacUsu) {
 		this.fecNacUsu = fecNacUsu;
+	}
+
+	public String getUsuUsu() {
+		return usuUsu;
+	}
+
+	public void setUsuUsu(String usuUsu) {
+		this.usuUsu = usuUsu;
+	}
+
+	public String getPassUsu() {
+		return passUsu;
+	}
+
+	public void setPassUsu(String passUsu) {
+		this.passUsu = passUsu;
 	}
 }
